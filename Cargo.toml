@@ -1,0 +1,15 @@
+[package]
+name = "e9571_config-reader"
+version = "0.1.1"
+edition = "2024"
+description = "A simple Rust crate to read config.json from executable directory"
+license = "MIT"
+repository = "https://github.com/e9571/config-reader"
+documentation = "https://docs.rs/e9571_config-reader"
+homepage = "https://github.com/e9571"
+keywords = ["config", "json", "file-reading", "configuration", "data-processing"]
+categories = ["config", "parsing"]
+
+
+[dependencies]
+serde_json = "1.0"
